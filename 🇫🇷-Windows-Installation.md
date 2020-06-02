@@ -1,6 +1,5 @@
-# Welcome to the IdeaBot wiki!
+## 🇫🇷 WINDOWS INSTALLATION
 
-## WINDOWS INSTALLATION
 
 Install node.js
 Download Release Bot version.
