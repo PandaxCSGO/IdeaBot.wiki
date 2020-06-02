@@ -1,12 +1,12 @@
-## 🇫🇷 WINDOWS INSTALLATION
 
-
-Install node.js
-Download Release Bot version.
-Launch "Node.js command prompt"
-Type "cd `path of your bot folders`
-Type "npm install"
-Config you bot on "config.json & richpresence.json"
-Type "node index.js" 
+1. Install node.js.
+2. Download Release Bot version.
+3. Launch _"Node.js command prompt"_.
+4. Type _"cd `path of your bot folders`"_.
+5. Type _"npm install"_.
+6. Config you bot on _"config.json & richpresence.json"_.
+7. Type _"node index.js"_.
 
 You bot has been launched! ENJOY !!!
+
+***
